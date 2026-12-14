@@ -1,0 +1,5 @@
+{% if include.post.thumbnail %}
+<a href="{{ include.post.url }}" class="post-thumbnail">
+  <img src="{{ include.post.thumbnail }}" alt="{{ include.post.title | escape }}" loading="lazy" width="360" height="640">
+</a>
+{% endif %}

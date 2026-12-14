@@ -17,6 +17,9 @@ layout: default
     {% endfor %}
   </div>
   {% endif %}
+  {% if page.youtube_id %}
+  {% include youtube.html id=page.youtube_id title=page.title %}
+  {% endif %}
   {{ content }}
 </div>
 

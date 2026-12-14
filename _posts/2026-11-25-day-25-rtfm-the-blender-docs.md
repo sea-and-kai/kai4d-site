@@ -1,0 +1,9 @@
+---
+layout: post
+title: "Day 25 - RTFM, the Blender Docs"
+date: 2026-11-25 20:06:06 -0800
+categories: ["vlog"]
+tags: ["geometrynodes", "resources"]
+youtube_id: "Gqs3p4I-Q5Q"
+thumbnail: /public/thumbnails/Gqs3p4I-Q5Q.jpg
+---

@@ -11,7 +11,9 @@ Browse all posts from the start.
 <div class="posts">
   {% assign sorted_posts = site.posts | sort: 'date' %}
   {% for post in sorted_posts %}
-  <div class="post">
+  <div class="post post-listing">
+    {% include post-thumbnail.html post=post %}
+    <div class="post-summary">
     <h2 class="post-title">
       <a href="{{ post.url }}">
         {{ post.title }}
@@ -21,8 +23,9 @@ Browse all posts from the start.
     {{ post.excerpt | strip_html | truncatewords: 30 }}
     <br />
     <a href="{{ post.url }}" class="read-more">&gt; Read more</a>
-    <hr />
+    </div>
   </div>
+  <hr />
   {% endfor %}
 </div>
 
