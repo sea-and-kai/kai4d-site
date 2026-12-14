@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Day 15 - Blender Drivers are a superpower"
-date: 2026-11-15 18:25:13 -0800
+date: 2026-11-15 21:25:13 -0500
 categories: ["vlog"]
 tags: ["3danimation", "drivers"]
 youtube_id: "3tbEn0fEfL8"

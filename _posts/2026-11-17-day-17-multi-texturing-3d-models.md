@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Day 17 - Multi-Texturing 3D models"
-date: 2026-11-17 18:44:58 -0800
+date: 2026-11-17 21:44:58 -0500
 categories: ["vlog"]
 tags: ["3dgraphics", "shaders"]
 youtube_id: "bV-yGw39NZE"

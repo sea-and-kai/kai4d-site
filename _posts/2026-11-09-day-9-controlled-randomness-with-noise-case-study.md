@@ -2,7 +2,7 @@
 layout: post
 title: "Day 9 - Controlled Randomness with Noise Case Study"
 description: "BONUS CONTENT because I love y’all 🫶"
-date: 2026-11-09 18:47:41 -0800
+date: 2026-11-09 21:47:41 -0500
 categories: ["vlog"]
 tags: ["shaders"]
 youtube_id: "2E19jUDiPqA"

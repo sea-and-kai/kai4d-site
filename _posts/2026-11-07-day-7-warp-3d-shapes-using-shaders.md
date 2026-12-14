@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Day 7 - Warp 3D shapes using shaders"
-date: 2026-11-07 18:35:55 -0800
+date: 2026-11-07 21:35:55 -0500
 categories: ["vlog"]
 tags: ["3dgraphics", "shaders"]
 youtube_id: "pPMofXid6Gw"
